@@ -10,6 +10,8 @@
   </a>
 </p>
 
+[![🥟 Buy me a Panzerotto](https://img.shields.io/badge/Buy_me_a_Panzerotto-b8862e?style=for-the-badge&logo=buymeacoffee&logoColor=f2c14e)](https://buymeacoffee.com/sciascillo)
+
 Gioco roguelike tipo *Vampire Survivors* ambientato a Bari la mattina della Vigilia.
 
 Sei **Lou Cacatone** e devi andare dal punto **A** (Mungivacca) al punto **B**
